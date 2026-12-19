@@ -92,8 +92,12 @@ GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp
 
 ---
 ## Oyun İçi Ekran Görüntüleri
-<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120337" src="https://github.com/user-attachments/assets/224239e6-ed5b-4b6a-89f5-4871d7334a1a" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115248" src="https://github.com/user-attachments/assets/ac4b9552-e3c0-4dbb-902a-6613f65c5023" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120404" src="https://github.com/user-attachments/assets/80cc1188-5e7a-4d95-9ea0-167bdeb4c28e" />
+
+
 
 <p align="center">
   <em>"Karanlığa bakma… ama arkandan geleni de unutma."</em>
