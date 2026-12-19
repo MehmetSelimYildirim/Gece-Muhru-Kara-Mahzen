@@ -19,9 +19,6 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 
 ---
 
-GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp4` (`1280×720`, 30 fps, H.264/AAC, ~17 sn — önden takip kamerası, koşma/nefes/kovalama sesleri ve *Kara Mahzen* & *Unutulan Arşiv* sahneleri).
-
-
 
 ## Öne Çıkan Özellikler
 
