@@ -4,7 +4,7 @@
 <h1 align="center">Gece Mührü: Kara Mahzen (v4.1)</h1>
 
 <p align="center">
-  <strong>Yıldırım Studio</strong> tarafından geliştirilen 3D birinci şahıs Türk korku oyunu 
+  <strong>Yıldırım Studio,Mehmet Selim Yıldırım</strong> tarafından geliştirilen 3D birinci şahıs Türk korku oyunu 
 </p>
 
 ---
