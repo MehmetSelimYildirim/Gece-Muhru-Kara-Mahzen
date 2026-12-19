@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://battery.gd" id="1_battery"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bat"]
+radius = 1.12
+
+[node name="BatteryPickup" type="Area3D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_battery")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("SphereShape3D_bat")
+
+[node name="VisualPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+light_color = Color(1, 0.65, 0.26, 1)
+light_energy = 0.80
+omni_range = 1.7
+omni_attenuation = 1.85

@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://library_builder.gd" id="1_library"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://monster.tscn" id="3_monster"]
+[ext_resource type="Script" path="res://game_manager.gd" id="4_gm"]
+[ext_resource type="Script" path="res://ui.gd" id="5_ui"]
+
+[node name="Library" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="LibraryBuilder" type="Node3D" parent="."]
+script = ExtResource("1_library")
+
+[node name="Scrolls" type="Node3D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 24)
+
+[node name="HorrorMonster" parent="." instance=ExtResource("3_monster")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.3, -20)
+
+[node name="UI" type="CanvasLayer" parent="."]
+process_mode = 3
+script = ExtResource("5_ui")
+
+[node name="GameManager" type="Node" parent="."]
+process_mode = 3
+script = ExtResource("4_gm")
+stage_mode = "library"

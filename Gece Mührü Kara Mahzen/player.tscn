@@ -1,0 +1,73 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://player.gd" id="1_player"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.42
+height = 1.75
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.52, 0)
+
+[node name="CameraRig" type="Node3D" parent="Head"]
+
+[node name="Camera3D" type="Camera3D" parent="Head/CameraRig"]
+current = true
+fov = 75.0
+near = 0.05
+far = 52.0
+
+[node name="Flashlight" type="SpotLight3D" parent="Head/CameraRig/Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, -0.075, -0.26)
+light_color = Color(1, 0.84, 0.58, 1)
+light_energy = 8.5
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_blur = 2.2
+spot_range = 20.0
+spot_attenuation = 1.05
+spot_angle = 52.0
+spot_angle_attenuation = 1.35
+
+[node name="FlashlightOuter" type="SpotLight3D" parent="Head/CameraRig/Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, -0.075, -0.26)
+light_color = Color(1, 0.7, 0.38, 1)
+light_energy = 2.6
+shadow_enabled = false
+spot_range = 10.5
+spot_attenuation = 1.1
+spot_angle = 72.0
+spot_angle_attenuation = 1.4
+
+[node name="TorchRig" type="Node3D" parent="Head/CameraRig/Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.075, -0.40)
+
+[node name="NearAura" type="OmniLight3D" parent="Head"]
+light_color = Color(1, 0.72, 0.38, 1)
+light_energy = 2.1
+omni_range = 5.5
+omni_attenuation = 1.1
+
+[node name="BumpAudioPlayer" type="AudioStreamPlayer" parent="."]
+volume_db = -4.0
+
+[node name="ClickAudioPlayer" type="AudioStreamPlayer" parent="."]
+volume_db = -6.0
+
+[node name="StepAudioPlayer" type="AudioStreamPlayer" parent="."]
+volume_db = -2.0
+
+[node name="RunStepAudioPlayer" type="AudioStreamPlayer" parent="."]
+volume_db = 1.5
+
+[node name="BreathAudioPlayer" type="AudioStreamPlayer" parent="."]
+volume_db = -10.0

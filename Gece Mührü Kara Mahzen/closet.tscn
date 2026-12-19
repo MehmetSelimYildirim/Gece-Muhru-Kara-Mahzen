@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://closet.gd" id="1_closet"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cabinet"]
+size = Vector3(1.35, 2.35, 0.9)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_interact"]
+radius = 1.22
+
+[node name="Closet" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("1_closet")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.175, 0)
+shape = SubResource("BoxShape3D_cabinet")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="InteractionArea" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0.55)
+collision_layer = 4
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea"]
+shape = SubResource("SphereShape3D_interact")
+
+[node name="HidePoint" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0.08, 0.04)
+
+[node name="ExitPoint" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0.08, 1.18)
+
+[node name="CreakAudio" type="AudioStreamPlayer3D" parent="."]
+volume_db = -3.0

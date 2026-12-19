@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://room_door.gd" id="1_room_door"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_door_interact"]
+radius = 1.22
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_door_monster"]
+radius = 2.65
+
+[node name="RoomDoor" type="Node3D"]
+script = ExtResource("1_room_door")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="InteractArea" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+collision_layer = 4
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea"]
+shape = SubResource("SphereShape3D_door_interact")
+
+[node name="MonsterArea" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+collision_layer = 4
+collision_mask = 9
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MonsterArea"]
+shape = SubResource("SphereShape3D_door_monster")
