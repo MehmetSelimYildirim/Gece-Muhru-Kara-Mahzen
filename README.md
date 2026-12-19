@@ -53,17 +53,16 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 
 ---
 
-## Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma (Windows `.exe`)
 
-### Godot 4.x (Ana Sürüm)
+Oyun **Windows için hazır `.exe`** olarak dışa aktarılmıştır; herhangi bir oyun motoru veya ek kurulum gerekmez.
 
-1. Bu depoyu indirin (`Code` → `Download ZIP` veya `git clone`).
-2. **Godot Engine 4.x**'i açın ve **Import** seçeneğiyle proje klasöründeki `project.godot` dosyasını seçin.
-3. Proje yüklendikten sonra **`F5`** tuşuna basarak oyunu başlatın.
+1. GitHub sayfasındaki **Releases** bölümünden (veya depodaki ilgili indirme dosyasından) en güncel sürümü indirin.
+2. Dosya `.zip` / `.rar` arşivi içindeyse önce bir klasöre çıkartın (`.exe` ile birlikte gelen `.pck` dosyası aynı klasörde kalmalıdır).
+3. **`GeceMuhru.exe`** (veya indirdiğiniz klasördeki `.exe` dosyası) üzerine çift tıklayarak oyunu doğrudan başlatın.
+4. Windows SmartScreen *"Windows kişisel bilgisayarınızı korudu"* uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** seçeneğine tıklayın.
 
-### Unreal Engine 5.8.4 (Opsiyonel Yedek Sürüm)
-
-İsteğe bağlı C++ portu için `KaranlikKoridor.uproject` dosyasını Unreal Engine 5.8.4 ile açıp **`Alt + P`** ile oynayabilirsiniz.
+> İpucu: Daha akıcı performans için oyun içindeki **Ayarlar** menüsünden Grafik Kalitesi, VSync ve Tam Ekran seçeneklerini ayarlayabilirsiniz.
 
 ---
 
@@ -79,7 +78,7 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 - `monster.tscn / monster.gd` — Kovalayan karanlık varlık yapay zekâsı
 - `icon.png` — Oyun simgesi
 - `github-banner.jpg` — 16:9 kapak görseli
-- `gece-muhru-trailer.mp4` — Tanıtım videosu
+
 
 ---
 
@@ -107,4 +106,5 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 
 <p align="center">
   <em>"Karanlığa bakma… ama arkandan geleni de unutma."</em>
+   <strong>Yıldırım Studio,Mehmet Selim Yıldırım</strong>
 </p>
