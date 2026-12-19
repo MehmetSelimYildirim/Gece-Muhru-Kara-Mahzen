@@ -21,13 +21,7 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 
 GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp4` (`1280×720`, 30 fps, H.264/AAC, ~17 sn — önden takip kamerası, koşma/nefes/kovalama sesleri ve *Kara Mahzen* & *Unutulan Arşiv* sahneleri).
 
-## Oyun İçi Ekran Görüntüleri (Önden Takip)
 
-![Kara Mahzen kaçış](<img width="1280" height="720" alt="shot-mahzen-kacis" src="https://github.com/user-attachments/assets/045dc401-f597-4635-a846-967182721fac" />) |
-![Unutulan Arşiv kaçış](<img width="1280" height="720" alt="shot-kutuphane-kacis" src="https://github.com/user-attachments/assets/a67190cb-5546-4e45-a35c-c1f636116767" />) | 
-![Yakın takip](<img width="1280" height="720" alt="shot-yakin-takip" src="https://github.com/user-attachments/assets/21fa3731-1dc8-4add-abe3-ae1907b3ce63" />) |
-
----
 
 ## Öne Çıkan Özellikler
 
@@ -97,6 +91,7 @@ GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp
 - **Kurucu & Ses:** Mehmet Selim Yıldırım
 
 ---
+## Oyun İçi Ekran Görüntüleri
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115248" src="https://github.com/user-attachments/assets/ac4b9552-e3c0-4dbb-902a-6613f65c5023" />
 
