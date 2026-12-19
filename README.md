@@ -1,6 +1,4 @@
 
-https://github.com/user-attachments/assets/45166a14-91df-40c6-ba6e-8cb8b82adb34
-
 <p align="center">
   <img src="github-banner.jpg" alt="Gece Mührü: Kara Mahzen Kapak Görseli" width="100%" />
 </p>
