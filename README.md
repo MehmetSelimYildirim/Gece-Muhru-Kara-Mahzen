@@ -1,5 +1,6 @@
 
 
+
 <h1 align="center">Gece Mührü: Kara Mahzen (v4.1)</h1>
 
 <p align="center">
@@ -94,6 +95,13 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120404" src="https://github.com/user-attachments/assets/80cc1188-5e7a-4d95-9ea0-167bdeb4c28e" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120816" src="https://github.com/user-attachments/assets/6b12fc82-fad4-4e9e-ab85-5cf25ae1aae5" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120432" src="https://github.com/user-attachments/assets/fb868bc7-5bff-46fd-b218-b9859289ca35" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120456" src="https://github.com/user-attachments/assets/25e0d386-e398-4758-8f52-8ae3b7cde440" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120927" src="https://github.com/user-attachments/assets/fb001193-3d26-4e13-8df5-5f7ff5e6d885" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120840" src="https://github.com/user-attachments/assets/4e0ca8df-ba53-4fbf-95de-ca4a1dcb701f" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120506" src="https://github.com/user-attachments/assets/80d8b911-d507-484e-8b51-3b0b5f45df6f" />
+
+
 
 
 
