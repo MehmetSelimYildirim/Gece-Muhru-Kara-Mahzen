@@ -6,7 +6,7 @@
 <h1 align="center">Gece Mührü: Kara Mahzen (v4.1)</h1>
 
 <p align="center">
-  <strong>Yıldırım Studio</strong> tarafından geliştirilen 3D birinci şahıs Türk korku oyunu — <strong>Godot 4.x</strong>
+  <strong>Yıldırım Studio</strong> tarafından geliştirilen 3D birinci şahıs Türk korku oyunu 
 </p>
 
 ---
