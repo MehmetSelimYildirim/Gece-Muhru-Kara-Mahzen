@@ -19,15 +19,11 @@ Ancak mahzen kimseyi kolay bırakmıyor… Duaları topla, gölgeden kaç ve mü
 
 ---
 
-## Tanıtım Videosu
-
 GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp4` (`1280×720`, 30 fps, H.264/AAC, ~17 sn — önden takip kamerası, koşma/nefes/kovalama sesleri ve *Kara Mahzen* & *Unutulan Arşiv* sahneleri).
 
 ## Oyun İçi Ekran Görüntüleri (Önden Takip)
 
-| Kara Mahzen Kaçış | Unutulan Arşiv | Yakın Takip |
-| --- | --- | --- |
-| ![Kara Mahzen kaçış](<img width="1280" height="720" alt="shot-mahzen-kacis" src="https://github.com/user-attachments/assets/045dc401-f597-4635-a846-967182721fac" />) |
+![Kara Mahzen kaçış](<img width="1280" height="720" alt="shot-mahzen-kacis" src="https://github.com/user-attachments/assets/045dc401-f597-4635-a846-967182721fac" />) |
 ![Unutulan Arşiv kaçış](<img width="1280" height="720" alt="shot-kutuphane-kacis" src="https://github.com/user-attachments/assets/a67190cb-5546-4e45-a35c-c1f636116767" />) | 
 ![Yakın takip](<img width="1280" height="720" alt="shot-yakin-takip" src="https://github.com/user-attachments/assets/21fa3731-1dc8-4add-abe3-ae1907b3ce63" />) |
 
