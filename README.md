@@ -1,5 +1,3 @@
-<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
-<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115248" src="https://github.com/user-attachments/assets/ac4b9552-e3c0-4dbb-902a-6613f65c5023" />
 
 <p align="center">
   <img src="github-banner.jpg" alt="Gece Mührü: Kara Mahzen Kapak Görseli" width="100%" />
@@ -104,6 +102,8 @@ GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp
 - **Kurucu & Ses:** Mehmet Selim Yıldırım
 
 ---
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115248" src="https://github.com/user-attachments/assets/ac4b9552-e3c0-4dbb-902a-6613f65c5023" />
 
 <p align="center">
   <em>"Karanlığa bakma… ama arkandan geleni de unutma."</em>
