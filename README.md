@@ -96,6 +96,7 @@ GitHub sürüm veya README sayfasına yükleyebilirsiniz: `gece-muhru-trailer.mp
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115248" src="https://github.com/user-attachments/assets/ac4b9552-e3c0-4dbb-902a-6613f65c5023" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 115328" src="https://github.com/user-attachments/assets/f2c94cad-4e09-4fb5-80fb-166ccc616fca" />
 <img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120404" src="https://github.com/user-attachments/assets/80cc1188-5e7a-4d95-9ea0-167bdeb4c28e" />
+<img width="1919" height="1079" alt="Ekran görüntüsü 2026-12-19 120816" src="https://github.com/user-attachments/assets/6b12fc82-fad4-4e9e-ab85-5cf25ae1aae5" />
 
 
 
