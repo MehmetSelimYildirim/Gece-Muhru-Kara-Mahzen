@@ -1,8 +1,4 @@
 
-<p align="center">
-  <img src="github-banner.jpg" alt="Gece Mührü: Kara Mahzen Kapak Görseli" width="100%" />
-</p>
-
 <h1 align="center">Gece Mührü: Kara Mahzen (v4.1)</h1>
 
 <p align="center">
@@ -13,7 +9,7 @@
 
 ## Hikâye
 
-**Karanlıksu · 1983**<img width="1280" height="720" alt="shot-mahzen-kacis" src="https://github.com/user-attachments/assets/40aca8fa-8bfa-4323-beb8-f90012a91499" />
+**Karanlıksu · 1983**<img
 
 
 1983 kışında eski medresenin altındaki **Kara Mahzen** mühürlendi; içerideki bekçiden geriye yalnızca yarım yanmış bir gaz lambası kaldı. **Yusuf Hoca**, kuzeydeki demir kapıyı açabilmek için odalara ve koridorlara dağılmış **koruyucu duaları**, ardından **Unutulan Arşiv**'deki kayıp **mühür sayfalarını** toplamak zorunda.
